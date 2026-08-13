@@ -1,0 +1,45 @@
+{
+    "isBulkRegistration": true,
+    "isIdentify": false,
+    "medicoLegalCase": false,
+    "patientConditionId": null,
+    "countryId": 6138,
+    "payerClassId": 6482,
+    "citizenBulk": [
+        {
+            "genderId": 1,
+            "citizenTitleId": 25,
+            "firstName": null,
+            "familyName": null,
+            "dateOfBirth": "13-Aug-1999",
+            "entryByAge": true,
+            "identificationMarks": "n/a",
+            "patientConditionId": null,
+            "caseTypeIds": ""
+        }
+    ],
+    "referringDoctorId": null,
+    "unitId": 2580,
+    "unitHeadId": 21728,
+    "referenceCareProviderId": null,
+    "incidentDate": null,
+    "patientEpisodeRequestServices": [
+        {
+            "serviceDoctorId": 21728,
+            "serviceMapId": 582729,
+            "qty": 1,
+            "packageIdf": null,
+            "rate": 0,
+            "grossAmt": 0,
+            "rowStatus": 1,
+            "orderSetID": null
+        }
+    ],
+    "relativeContactPerson": null,
+    "relativeContactNumber": null,
+    "relativeContactAddress": null,
+    "emergencyContactPerson": null,
+    "emergencyContactNumber": null,
+    "emergencyContactAddress": null,
+    "caseTypeIds": ""
+}

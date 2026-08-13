@@ -1,0 +1,10 @@
+curl ^"https://qa.bmchealth.in/api/v1/front-desk/voucher/save-data^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"Authorization: Bearer PLACEHOLDER_TOKEN^" ^
+  -H ^"Referer: https://qa.bmchealth.in/front-desk/voucher/finance-voucher?voucherType=OPD^%^20Cash^%^20Memo^&patientEpisodeIDP=1^&citizenIDP=2607405^" ^
+  -H ^"sec-ch-ua: ^\^"Not;A=Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"150^\^", ^\^"Google Chrome^\^";v=^\^"150^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36^" ^
+  -H ^"Accept: application/json^" ^
+  -H ^"Content-Type: application/json^" ^
+  --data-raw ^"^{^\"patientEncounterServiceIds^\":^[3148969^],^\"paymentModeDP^\":1,^\"amount^\":10,^\"paymentFor^\":2,^\"narration^\":^\"Being Payment Received for OPD Cash Memo  from Vikash  Patel^\",^\"name^\":^\"Vikash Patel^\",^\"citizenIdf^\":2607405,^\"patientEncounterIdf^\":2297704}^"

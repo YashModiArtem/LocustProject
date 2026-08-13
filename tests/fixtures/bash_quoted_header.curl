@@ -1,0 +1,5 @@
+curl 'https://api.example.com/v1/headers' \
+  -H 'sec-ch-ua-platform: "Windows"' \
+  -H 'sec-ch-ua: "Not;A=Brand";v="8", "Chromium";v="150", "Google Chrome";v="150"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'Accept: application/json'

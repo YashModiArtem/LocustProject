@@ -1,0 +1,4 @@
+curl --url 'https://api.example.com/v1/orders' \
+  -X GET \
+  -H 'X-Api-Key: demo-key' \
+  -H 'Accept: application/json'
